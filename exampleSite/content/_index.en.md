@@ -6,4 +6,4 @@ title: The Home Page
 
 This {{< color red >}}word{{< /color >}} is red.
 
-{{< blockcolor yellow >}}This is {{<color blue >}}blue{{< /color >}} but the entire paragraph is yellow.{{< /blockcolor >}}
+{{< pcolor yellow >}}This is {{<color blue >}}blue{{< /color >}} but the entire paragraph is yellow.{{< /pcolor >}}

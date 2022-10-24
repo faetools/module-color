@@ -1,3 +1,7 @@
+/* highlight colors
+TODO: scscc
+*/
+
 /* Reset user agent stylesheet */
 mark {
 	background-color: transparent;
@@ -91,11 +95,8 @@ mark.red_background {
 }
 
 /* block colors
-TODO
-- scscc with: p, blockquote, li, ol, ul, ...
+TODO: scscc
 */
-
-:not(mark)
 
 /* we might need this as an override */
 :not(mark).default-color {
