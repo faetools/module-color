@@ -1,7 +1,7 @@
-module github.com/faetools/theme-minimal/exampleSite
+module github.com/faetools/module-color/exampleSite
 
 go 1.19
 
-replace github.com/faetools/module-katex => ../
+replace github.com/faetools/module-color => ../
 
-require github.com/faetools/module-katex v0.0.0-00010101000000-000000000000 // indirect
+require github.com/faetools/module-color v0.0.0-20221024214804-d7021ee134b0 // indirect

@@ -1,4 +1,4 @@
-title: Example Katex Site
+title: Example Color Site
 module:
   imports:
-    - path: github.com/faetools/module-katex
+    - path: github.com/faetools/module-color

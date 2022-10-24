@@ -1,1 +1,1 @@
-# module-katex
+# module-color
