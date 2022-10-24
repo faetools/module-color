@@ -1,0 +1,227 @@
+/* Reset user agent stylesheet */
+mark {
+	background-color: transparent;
+	color: unset;
+}
+
+/* we might need this as an override */
+mark.default-color {
+	color: rgba(55, 53, 47, 1);
+}
+
+mark.gray {
+	color: rgba(120, 119, 116, 1);
+	fill: rgba(120, 119, 116, 1);
+}
+
+mark.brown {
+	color: rgba(159, 107, 83, 1);
+	fill: rgba(159, 107, 83, 1);
+}
+
+mark.orange {
+	color: rgba(217, 115, 13, 1);
+	fill: rgba(217, 115, 13, 1);
+}
+
+mark.yellow {
+	color: rgba(203, 145, 47, 1);
+	fill: rgba(203, 145, 47, 1);
+}
+
+mark.teal {
+	color: rgba(68, 131, 97, 1);
+	fill: rgba(68, 131, 97, 1);
+}
+
+mark.blue {
+	color: rgba(51, 126, 169, 1);
+	fill: rgba(51, 126, 169, 1);
+}
+
+mark.purple {
+	color: rgba(144, 101, 176, 1);
+	fill: rgba(144, 101, 176, 1);
+}
+
+mark.pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+
+mark.red {
+	color: rgba(212, 76, 71, 1);
+	fill: rgba(212, 76, 71, 1);
+}
+
+mark.gray_background {
+	background: rgba(241, 241, 239, 1);
+}
+
+mark.brown_background {
+	background: rgba(244, 238, 238, 1);
+}
+
+mark.orange_background {
+	background: rgba(251, 236, 221, 1);
+}
+
+mark.yellow_background {
+	background: rgba(251, 243, 219, 1);
+}
+
+mark.teal_background {
+	background: rgba(237, 243, 236, 1);
+}
+
+mark.blue_background {
+	background: rgba(231, 243, 248, 1);
+}
+
+mark.purple_background {
+	background: rgba(244, 240, 247, 0.8);
+}
+
+mark.pink_background {
+	background: rgba(249, 238, 243, 0.8);
+}
+
+mark.red_background {
+	background: rgba(253, 235, 236, 1);
+}
+
+/* block colors
+TODO
+- scscc with: p, blockquote, li, ol, ul, ...
+*/
+
+:not(mark)
+
+/* we might need this as an override */
+:not(mark).default-color {
+	color: inherit;
+	fill: inherit;
+}
+
+:not(mark).gray {
+	color: rgba(120, 119, 116, 1);
+	fill: rgba(120, 119, 116, 1);
+}
+
+:not(mark).brown {
+	color: rgba(159, 107, 83, 1);
+	fill: rgba(159, 107, 83, 1);
+}
+
+:not(mark).orange {
+	color: rgba(217, 115, 13, 1);
+	fill: rgba(217, 115, 13, 1);
+}
+
+:not(mark).yellow {
+	color: rgba(203, 145, 47, 1);
+	fill: rgba(203, 145, 47, 1);
+}
+
+:not(mark).teal {
+	color: rgba(68, 131, 97, 1);
+	fill: rgba(68, 131, 97, 1);
+}
+
+:not(mark).blue {
+	color: rgba(51, 126, 169, 1);
+	fill: rgba(51, 126, 169, 1);
+}
+
+:not(mark).purple {
+	color: rgba(144, 101, 176, 1);
+	fill: rgba(144, 101, 176, 1);
+}
+
+:not(mark).pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+
+:not(mark).red {
+	color: rgba(212, 76, 71, 1);
+	fill: rgba(212, 76, 71, 1);
+}
+
+:not(mark).gray_background {
+	background: rgba(241, 241, 239, 1);
+}
+
+:not(mark).brown_background {
+	background: rgba(244, 238, 238, 1);
+}
+
+:not(mark).orange_background {
+	background: rgba(251, 236, 221, 1);
+}
+
+:not(mark).yellow_background {
+	background: rgba(251, 243, 219, 1);
+}
+
+:not(mark).teal_background {
+	background: rgba(237, 243, 236, 1);
+}
+
+:not(mark).blue_background {
+	background: rgba(231, 243, 248, 1);
+}
+
+:not(mark).purple_background {
+	background: rgba(244, 240, 247, 0.8);
+}
+
+:not(mark).pink_background {
+	background: rgba(249, 238, 243, 0.8);
+}
+
+:not(mark).red_background {
+	background: rgba(253, 235, 236, 1);
+}
+
+/* TODO select-value */
+
+.select-value-color-pink {
+	background-color: rgba(245, 224, 233, 1);
+}
+
+.select-value-color-purple {
+	background-color: rgba(232, 222, 238, 1);
+}
+
+.select-value-color-green {
+	background-color: rgba(219, 237, 219, 1);
+}
+
+.select-value-color-gray {
+	background-color: rgba(227, 226, 224, 1);
+}
+
+.select-value-color-opaquegray {
+	background-color: rgba(255, 255, 255, 0.0375);
+}
+
+.select-value-color-orange {
+	background-color: rgba(250, 222, 201, 1);
+}
+
+.select-value-color-brown {
+	background-color: rgba(238, 224, 218, 1);
+}
+
+.select-value-color-red {
+	background-color: rgba(255, 226, 221, 1);
+}
+
+.select-value-color-yellow {
+	background-color: rgba(253, 236, 200, 1);
+}
+
+.select-value-color-blue {
+	background-color: rgba(211, 229, 239, 1);
+}
