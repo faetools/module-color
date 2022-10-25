@@ -1,0 +1,1 @@
+# github.com/faetools/module-css-bundler v0.0.0-20221025231743-db61dab7d2ae

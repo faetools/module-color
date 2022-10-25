@@ -4,4 +4,4 @@ go 1.19
 
 replace github.com/faetools/module-color => ../
 
-require github.com/faetools/module-color v0.0.0-20221024214804-d7021ee134b0 // indirect
+require github.com/faetools/module-color v0.0.0-20221024215923-14869ad36ec3 // indirect

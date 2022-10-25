@@ -6,8 +6,7 @@
 <meta name="description" content="{{ .Description | default .Site.Params.description }}">
 {{- end }}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- TODO phase out in favor of CSS and JS bundler -->
-{{ partial "inject/color" . }}
+{{ partial "head/css" . }}
 
 <header>
   {{ if not (gt (len .Site.Menus) 1) }}

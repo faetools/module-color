@@ -2,8 +2,10 @@
 title: The Home Page
 ---
 
-{{< color red >}}This is a red paragraph.{{< /color >}}
+Hello!
 
-This {{< color red >}}word{{< /color >}} is red.
+{{< color mark red >}}This is a red paragraph.{{< /color >}}
 
-{{< pcolor yellow >}}This is {{<color blue >}}blue{{< /color >}} but the entire paragraph is yellow.{{< /pcolor >}}
+This {{< color mark red >}}word{{< /color >}} is red.
+
+{{< color p yellow >}}This is {{<color mark blue >}}blue{{< /color >}} but the entire paragraph is yellow.{{< /color >}}
