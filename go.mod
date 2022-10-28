@@ -1,4 +1,4 @@
-module github.com/faetools/module-color
+module github.com/faetools/theme-minimal
 
 go 1.19
 
