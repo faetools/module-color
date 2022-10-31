@@ -1,12 +1,6 @@
-mark {
-	// Reset user agent stylesheet
-	background-color: transparent;
-	color: unset;
-
-	// we might need this as an override
-	&.default-color {
-		color: rgba(55, 53, 47, 1);
-	}
+// we might need this as an override
+mark.default-color {
+	color: rgba(55, 53, 47, 1);
 }
 
 :not(mark).default-color {
