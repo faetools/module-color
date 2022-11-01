@@ -1,132 +1,73 @@
 // we might need this as an override
-mark.default-color {
-	color: rgba(55, 53, 47, 1);
+// mark.default-color {
+// 	color: rgba(55, 53, 47, 1);
+// }
+
+// :not(mark).default-color {
+// 	color: inherit;
+// 	fill: inherit;
+// }
+
+$colors: (
+	"gray": rgba(120, 119, 116, 1),
+	"brown": rgba(159, 107, 83, 1),
+	"orange": rgba(217, 115, 13, 1),
+	"yellow": rgba(203, 145, 47, 1),
+	"teal": rgba(68, 131, 97, 1),
+	"blue": rgba(51, 126, 169, 1),
+	"purple": rgba(144, 101, 176, 1),
+	"pink": rgba(193, 76, 138, 1),
+	"red": rgba(212, 76, 71, 1),
+);
+
+@each $name,
+$color in $colors {
+	.#{$name} {
+		color: $color;
+		fill: $color;
+	}
 }
 
-:not(mark).default-color {
-	color: inherit;
-	fill: inherit;
+
+$background-colors: (
+	"gray": rgba(241, 241, 239, 1),
+	"brown": rgba(244, 238, 238, 1),
+	"orange": rgba(251, 236, 221, 1),
+	"yellow": rgba(251, 243, 219, 1),
+	"teal": rgba(237, 243, 236, 1),
+	"blue": rgba(231, 243, 248, 1),
+	"purple": rgba(244, 240, 247, 0.8),
+	"pink": rgba(249, 238, 243, 0.8),
+	"red": rgba(253, 235, 236, 1),
+);
+
+@each $name,
+$color in $background-colors {
+	.#{$name}_background {
+		background: $color;
+		color: contrast($color);
+	}
 }
 
-.gray {
-	color: rgba(120, 119, 116, 1);
-	fill: rgba(120, 119, 116, 1);
-}
+/* TODO use select-value colors */
 
-.brown {
-	color: rgba(159, 107, 83, 1);
-	fill: rgba(159, 107, 83, 1);
-}
+$select-value-background-colors: (
+	"pink": rgba(245, 224, 233, 1),
+	"purple": rgba(232, 222, 238, 1),
+	"green": rgba(219, 237, 219, 1),
+	"gray": rgba(227, 226, 224, 1),
+	"opaquegray": rgba(255, 255, 255, 0.0375),
+	"orange": rgba(250, 222, 201, 1),
+	"brown": rgba(238, 224, 218, 1),
+	"red": rgba(255, 226, 221, 1),
+	"yellow": rgba(253, 236, 200, 1),
+	"blue": rgba(211, 229, 239, 1),
+);
 
-.orange {
-	color: rgba(217, 115, 13, 1);
-	fill: rgba(217, 115, 13, 1);
-}
-
-.yellow {
-	color: rgba(203, 145, 47, 1);
-	fill: rgba(203, 145, 47, 1);
-}
-
-.teal {
-	color: rgba(68, 131, 97, 1);
-	fill: rgba(68, 131, 97, 1);
-}
-
-.blue {
-	color: rgba(51, 126, 169, 1);
-	fill: rgba(51, 126, 169, 1);
-}
-
-.purple {
-	color: rgba(144, 101, 176, 1);
-	fill: rgba(144, 101, 176, 1);
-}
-
-.pink {
-	color: rgba(193, 76, 138, 1);
-	fill: rgba(193, 76, 138, 1);
-}
-
-.red {
-	color: rgba(212, 76, 71, 1);
-	fill: rgba(212, 76, 71, 1);
-}
-
-.gray_background {
-	background: rgba(241, 241, 239, 1);
-}
-
-.brown_background {
-	background: rgba(244, 238, 238, 1);
-}
-
-.orange_background {
-	background: rgba(251, 236, 221, 1);
-}
-
-.yellow_background {
-	background: rgba(251, 243, 219, 1);
-}
-
-.teal_background {
-	background: rgba(237, 243, 236, 1);
-}
-
-.blue_background {
-	background: rgba(231, 243, 248, 1);
-}
-
-.purple_background {
-	background: rgba(244, 240, 247, 0.8);
-}
-
-.pink_background {
-	background: rgba(249, 238, 243, 0.8);
-}
-
-.red_background {
-	background: rgba(253, 235, 236, 1);
-}
-
-/* TODO select-value */
-
-.select-value-color-pink {
-	background-color: rgba(245, 224, 233, 1);
-}
-
-.select-value-color-purple {
-	background-color: rgba(232, 222, 238, 1);
-}
-
-.select-value-color-green {
-	background-color: rgba(219, 237, 219, 1);
-}
-
-.select-value-color-gray {
-	background-color: rgba(227, 226, 224, 1);
-}
-
-.select-value-color-opaquegray {
-	background-color: rgba(255, 255, 255, 0.0375);
-}
-
-.select-value-color-orange {
-	background-color: rgba(250, 222, 201, 1);
-}
-
-.select-value-color-brown {
-	background-color: rgba(238, 224, 218, 1);
-}
-
-.select-value-color-red {
-	background-color: rgba(255, 226, 221, 1);
-}
-
-.select-value-color-yellow {
-	background-color: rgba(253, 236, 200, 1);
-}
-
-.select-value-color-blue {
-	background-color: rgba(211, 229, 239, 1);
+@each $name,
+$color in $select-value-background-colors {
+	.select-value-color-#{$name} {
+		background-color: $color;
+		color: contrast($color);
+	}
 }
