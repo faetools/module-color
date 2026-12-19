@@ -1,5 +1,5 @@
 module github.com/faetools/module-color
 
-go 1.22.0
+go 1.23.2
 
-require github.com/faetools/module-css-bundler v0.0.0-20240306145130-8c5ebbc6f563 // indirect
+require github.com/faetools/module-css-bundler v0.0.0-20261219230631-197e4744643f // indirect
