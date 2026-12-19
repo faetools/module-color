@@ -4,3 +4,8 @@ module:
     - path: github.com/faetools/module-color
 build:
   writeStats: true
+markup:
+  goldmark:
+    renderer:
+      # A color nested in another reaches the outer one as HTML, which Markdown drops unless unsafe.
+      unsafe: true
