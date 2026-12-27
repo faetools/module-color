@@ -6,4 +6,5 @@ replace github.com/faetools/module-color => ../
 
 require (
 	github.com/faetools/module-color v0.0.0-20221024215923-14869ad36ec3 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20261226171737-1449bdb7b6ad // indirect
 )
